@@ -1,0 +1,39 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.env/
+
+# Python distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Local config
+*.env
+
+# Node modules (if any JS deps in future)
+node_modules/
+
+# Log files
+*.log
+
+# Ignore secrets
+*.secret
+
+# Ignore pip cache
+pip-wheel-metadata/
+
+# Ignore compiled shared objects
+*.so
