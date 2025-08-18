@@ -18,7 +18,7 @@ Thumbs.db
 # Editor files
 .vscode/
 .idea/
-*.swp
+*.swp INFO   127.0.0.1:45926 - "POST /chat HTTP/1.1" 405
 
 # Local config
 *.env
